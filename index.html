@@ -143,7 +143,7 @@ html[dir="rtl"] .top-actions{margin-right:auto;margin-left:0}
 const icons={Dashboard:'📊',Patients:'👥',Medications:'💊','Dispensing Schedule':'🗓️','Medicine Storage':'🗄️',Inventory:'📦','Health Monitoring':'❤️',Notifications:'🔔',Reports:'📈',Settings:'⚙️','Device Monitor':'🖥️'};
 const pages=Object.keys(icons);let page='Dashboard';
 const rolePages={
- 'Administrator':pages.concat(['Device Monitor']),
+ 'Administrator':pages,
  'Doctor':['Dashboard','Patients','Medications','Dispensing Schedule','Health Monitoring','Notifications','Reports'],
  'Patient':['Dashboard','Medications','Dispensing Schedule','Health Monitoring','Notifications'],
  'Family Member':['Dashboard','Dispensing Schedule','Health Monitoring','Notifications','Reports'],
